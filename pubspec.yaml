@@ -1,0 +1,50 @@
+name: DragonMoney
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  webview_flutter: ^4.13.0
+  url_launcher: ^6.3.2
+  cupertino_icons: ^1.0.8
+  firebase_core: ^4.2.1
+  firebase_messaging: ^16.0.4
+  appsflyer_sdk: ^6.17.7+1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.13.1   # <-- единственный пакет для иконок
+  flutter_native_splash: ^2.4.2
+  change_app_package_name: ^1.1.0
+
+flutter_native_splash:
+  color: "#ffffff"                      # цвет фона сплэша (выбери свой)
+  image: assets/splash/splash.png       # наш логотип для сплэша
+  
+  fullscreen: true
+
+ 
+# ВАЖНО: этот блок - на верхнем уровне, НЕ внутри flutter: и НЕ внутри dev_dependencies:
+flutter_launcher_icons:
+  android: true        # генерим иконки для Android
+  ios: true           # генерим иконки для iOS (для облачного Mac это ОК)
+  image_path: "assets/icon/icon_app.jpg"                 # базовая иконка (iOS + legacy android)
+  adaptive_icon_background: "assets/icon/icon_app_bg.png"  # фон для Android adaptive
+  adaptive_icon_foreground: "assets/icon/icon_app.png"  # передний слой для Android adaptive
+  min_sdk_android: 21
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/
+    - assets/icon/
+    - assets/splash/

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "905512817026",
+    "project_id": "com-dragonmoney-app",
+    "storage_bucket": "com-dragonmoney-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:905512817026:android:1041b6731774799a0fff9b",
+        "android_client_info": {
+          "package_name": "com.dragonmoney.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBN5nq4FeS5VzLO8AJRlplD0R_dJU0GDlc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
